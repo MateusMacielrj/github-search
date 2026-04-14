@@ -1,0 +1,80 @@
+section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;     
+  min-height: 50vh; 
+  gap: 1rem;      
+}
+
+
+section img {
+    width: 3rem;
+   
+   
+}
+
+.avatar {
+  width: 90px;
+  height: 90px;
+  background-color:#242729; 
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+section p {
+  max-width: 20rem;
+  text-align: center;
+  margin: 0 auto;
+}
+
+
+@media (min-width: 768px) {
+
+  section {
+    min-height: 60vh;
+    gap: 1.5rem;
+  }
+
+  .avatar {
+    width: 110px;
+    height: 110px;
+  }
+
+  .avatar img {
+    width: 85px;
+    height: 85px;
+  }
+
+  section p {
+    max-width: 28rem;
+    font-size: 1.05rem;
+  }
+}
+
+
+@media (min-width: 1024px) {
+
+  section {
+    min-height: 65vh;
+    gap: 2rem;
+  }
+
+  .avatar {
+    width: 160px;
+    height: 160px;
+  }
+
+  .avatar img {
+    width: 100px;
+    height: 100px;
+  }
+
+  section p {
+    max-width: 34rem;
+    font-size: 1.1rem;
+  }
+}

@@ -1,0 +1,142 @@
+.container {
+  min-height: calc(100vh - 90px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 24px 16px;
+  background: #0d1117;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* CARD PRINCIPAL */
+.profile-card {
+  width: 100%;
+  max-width: 520px;
+  background: #161b22;
+  border-radius: 16px;
+  padding: 28px 20px;
+  text-align: center;
+  border: 1px solid #30363d;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* AVATAR */
+.profile-card img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 3px solid #238636;
+  margin-bottom: 14px;
+}
+
+/* TEXTOS */
+.profile-card h1 {
+  color: #e6edf3;
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+.profile-card p {
+  color: #8b949e;
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+/* EXTRA INFO */
+.extra-info {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: #8b949e;
+}
+
+.extra-info a {
+  color: #58a6ff;
+  text-decoration: none;
+}
+
+.extra-info a:hover {
+  text-decoration: underline;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid #30363d;
+}
+
+.stats div {
+  background: #0d1117;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #30363d;
+  transition: 0.2s;
+}
+
+.stats div:hover {
+  transform: scale(1.02);
+}
+
+.stats strong {
+  color: #238636;
+  font-size: 18px;
+}
+
+.stats span {
+  display: block;
+  color: #8b949e;
+  font-size: 13px;
+}
+
+/* BOTÃO GITHUB */
+.github-btn {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 10px 16px;
+  background: #238636;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.github-btn:hover {
+  background: #2ea043;
+  transform: scale(1.03);
+}
+
+/* LOADING */
+.loading {
+  color: #8b949e;
+  font-size: 16px;
+}
+
+/* ===== TABLET ===== */
+@media (min-width: 768px) {
+  .stats {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .stats div {
+    width: 32%;
+  }
+}
+
+/* ===== DESKTOP ===== */
+@media (min-width: 1024px) {
+  .profile-card {
+    padding: 36px;
+  }
+
+  .profile-card h1 {
+    font-size: 24px;
+  }
+}

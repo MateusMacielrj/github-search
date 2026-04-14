@@ -1,0 +1,24 @@
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 16px;
+  border-top: 1px solid #ddd;
+  text-align: center;
+}
+
+footer p {
+  font-size: 0.9rem;
+}
+
+footer a {
+  text-decoration: none;
+  color: #026156;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+footer a:hover {
+  color: #048b7b;
+}
